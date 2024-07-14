@@ -1,4 +1,4 @@
-# Snake-Game-With-React-Native
+# facilitate
 Snake game built with React Native and TypeScript
 
 ## How to clone
